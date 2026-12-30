@@ -61,8 +61,10 @@
       </li>
       <li>
         <span class="n">2</span>
-        <div id="back"><b>Come back to this page</b> and tap <b>Open in Pinky</b>. The code fills itself in.</div>
-        <div id="paste"><b>Tap the invite link again</b>, and the code fills itself in. Or open Pinky, tap <b>I have an invite</b> and paste.
+        <div>
+          <span id="back"><b>Come back to this page</b> and tap <b>Open in Pinky</b>. The code fills itself in.</span>
+          <span id="again"><b>Tap the invite link again</b>, and the code fills itself in.</span>
+          Or open Pinky, tap <b>I have an invite</b> and paste.
           <button id="copy" class="box" type="button">Copy the invite</button>
         </div>
       </li>
@@ -94,7 +96,7 @@
   if (/Android/i.test(navigator.userAgent)) {
     open.href = "intent://join/" + code + "#Intent;scheme=pinky;package=com.sundaylabs.pinky;end";
     open.hidden = false;
-    document.getElementById("paste").hidden = true;
+    document.getElementById("again").hidden = true;
   } else {
     document.getElementById("back").hidden = true;
   }
